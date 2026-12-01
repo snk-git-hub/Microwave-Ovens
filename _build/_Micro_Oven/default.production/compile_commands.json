@@ -1,0 +1,32 @@
+[
+{
+  "directory": "C:/Users/shiva/MPLABProjects/_Micro_Oven/_build/_Micro_Oven/default.production",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__16F877A__ -c -mcpu=16F877A -mdfp=C:/Users/shiva/.mchp_packs/Microchip/PIC16Fxxx_DFP/1.9.176/xc8 -fno-short-double -fno-short-float -O0 -maddrqual=ignore -mwarn=-3 -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-osccal -mno-resetbits -mno-save-resetbits -mno-download -mno-stackcall -mno-default-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto -o CMakeFiles\\A__Micro_Oven_default_default_XC8_compile.dir\\C_\\Users\\shiva\\MPLABProjects\\_Micro_Oven\\clcd.c.p1 -c C:\\Users\\shiva\\MPLABProjects\\_Micro_Oven\\clcd.c",
+  "file": "C:/Users/shiva/MPLABProjects/_Micro_Oven/clcd.c",
+  "output": "C:/Users/shiva/MPLABProjects/_Micro_Oven/_build/_Micro_Oven/default.production/CMakeFiles/A__Micro_Oven_default_default_XC8_compile.dir/C_/Users/shiva/MPLABProjects/_Micro_Oven/clcd.c.p1"
+},
+{
+  "directory": "C:/Users/shiva/MPLABProjects/_Micro_Oven/_build/_Micro_Oven/default.production",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__16F877A__ -c -mcpu=16F877A -mdfp=C:/Users/shiva/.mchp_packs/Microchip/PIC16Fxxx_DFP/1.9.176/xc8 -fno-short-double -fno-short-float -O0 -maddrqual=ignore -mwarn=-3 -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-osccal -mno-resetbits -mno-save-resetbits -mno-download -mno-stackcall -mno-default-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto -o CMakeFiles\\A__Micro_Oven_default_default_XC8_compile.dir\\C_\\Users\\shiva\\MPLABProjects\\_Micro_Oven\\isr.c.p1 -c C:\\Users\\shiva\\MPLABProjects\\_Micro_Oven\\isr.c",
+  "file": "C:/Users/shiva/MPLABProjects/_Micro_Oven/isr.c",
+  "output": "C:/Users/shiva/MPLABProjects/_Micro_Oven/_build/_Micro_Oven/default.production/CMakeFiles/A__Micro_Oven_default_default_XC8_compile.dir/C_/Users/shiva/MPLABProjects/_Micro_Oven/isr.c.p1"
+},
+{
+  "directory": "C:/Users/shiva/MPLABProjects/_Micro_Oven/_build/_Micro_Oven/default.production",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__16F877A__ -c -mcpu=16F877A -mdfp=C:/Users/shiva/.mchp_packs/Microchip/PIC16Fxxx_DFP/1.9.176/xc8 -fno-short-double -fno-short-float -O0 -maddrqual=ignore -mwarn=-3 -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-osccal -mno-resetbits -mno-save-resetbits -mno-download -mno-stackcall -mno-default-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto -o CMakeFiles\\A__Micro_Oven_default_default_XC8_compile.dir\\C_\\Users\\shiva\\MPLABProjects\\_Micro_Oven\\keypad.c.p1 -c C:\\Users\\shiva\\MPLABProjects\\_Micro_Oven\\keypad.c",
+  "file": "C:/Users/shiva/MPLABProjects/_Micro_Oven/keypad.c",
+  "output": "C:/Users/shiva/MPLABProjects/_Micro_Oven/_build/_Micro_Oven/default.production/CMakeFiles/A__Micro_Oven_default_default_XC8_compile.dir/C_/Users/shiva/MPLABProjects/_Micro_Oven/keypad.c.p1"
+},
+{
+  "directory": "C:/Users/shiva/MPLABProjects/_Micro_Oven/_build/_Micro_Oven/default.production",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__16F877A__ -c -mcpu=16F877A -mdfp=C:/Users/shiva/.mchp_packs/Microchip/PIC16Fxxx_DFP/1.9.176/xc8 -fno-short-double -fno-short-float -O0 -maddrqual=ignore -mwarn=-3 -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-osccal -mno-resetbits -mno-save-resetbits -mno-download -mno-stackcall -mno-default-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto -o CMakeFiles\\A__Micro_Oven_default_default_XC8_compile.dir\\C_\\Users\\shiva\\MPLABProjects\\_Micro_Oven\\main.c.p1 -c C:\\Users\\shiva\\MPLABProjects\\_Micro_Oven\\main.c",
+  "file": "C:/Users/shiva/MPLABProjects/_Micro_Oven/main.c",
+  "output": "C:/Users/shiva/MPLABProjects/_Micro_Oven/_build/_Micro_Oven/default.production/CMakeFiles/A__Micro_Oven_default_default_XC8_compile.dir/C_/Users/shiva/MPLABProjects/_Micro_Oven/main.c.p1"
+},
+{
+  "directory": "C:/Users/shiva/MPLABProjects/_Micro_Oven/_build/_Micro_Oven/default.production",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__16F877A__ -c -mcpu=16F877A -mdfp=C:/Users/shiva/.mchp_packs/Microchip/PIC16Fxxx_DFP/1.9.176/xc8 -fno-short-double -fno-short-float -O0 -maddrqual=ignore -mwarn=-3 -msummary=-psect,-class,+mem,-hex,-file -ginhx32 -Wl,--data-init -mno-keep-startup -mno-osccal -mno-resetbits -mno-save-resetbits -mno-download -mno-stackcall -mno-default-config-bits -std=c99 -gdwarf-3 -mstack=compiled:auto:auto -o CMakeFiles\\A__Micro_Oven_default_default_XC8_compile.dir\\C_\\Users\\shiva\\MPLABProjects\\_Micro_Oven\\timers.c.p1 -c C:\\Users\\shiva\\MPLABProjects\\_Micro_Oven\\timers.c",
+  "file": "C:/Users/shiva/MPLABProjects/_Micro_Oven/timers.c",
+  "output": "C:/Users/shiva/MPLABProjects/_Micro_Oven/_build/_Micro_Oven/default.production/CMakeFiles/A__Micro_Oven_default_default_XC8_compile.dir/C_/Users/shiva/MPLABProjects/_Micro_Oven/timers.c.p1"
+}
+]

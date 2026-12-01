@@ -1,0 +1,4 @@
+C:/Users/shiva/MPLABProjects/_Micro_Oven/_build/_Micro_Oven/default/CMakeFiles/A__Micro_Oven_default_default_XC8_compile.dir
+C:/Users/shiva/MPLABProjects/_Micro_Oven/_build/_Micro_Oven/default/CMakeFiles/_Micro_Oven_default_image_5vR9u36L.dir
+C:/Users/shiva/MPLABProjects/_Micro_Oven/_build/_Micro_Oven/default/CMakeFiles/edit_cache.dir
+C:/Users/shiva/MPLABProjects/_Micro_Oven/_build/_Micro_Oven/default/CMakeFiles/rebuild_cache.dir

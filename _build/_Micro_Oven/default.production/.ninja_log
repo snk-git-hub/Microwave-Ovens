@@ -1,0 +1,10 @@
+# ninja log v7
+11	122	8178386629581078	CMakeFiles/A__Micro_Oven_default_default_XC8_compile.dir/C_/Users/shiva/MPLABProjects/_Micro_Oven/isr.c.p1	f80961d6116db528
+29	155	8178386629748791	CMakeFiles/A__Micro_Oven_default_default_XC8_compile.dir/C_/Users/shiva/MPLABProjects/_Micro_Oven/timers.c.p1	2b8b128d5f26a852
+17	157	8178386629633527	CMakeFiles/A__Micro_Oven_default_default_XC8_compile.dir/C_/Users/shiva/MPLABProjects/_Micro_Oven/keypad.c.p1	8b10e4a67bed271c
+4	160	8178386629511015	CMakeFiles/A__Micro_Oven_default_default_XC8_compile.dir/C_/Users/shiva/MPLABProjects/_Micro_Oven/clcd.c.p1	1a1dbbf0ab812b1a
+22	172	8178386629683563	CMakeFiles/A__Micro_Oven_default_default_XC8_compile.dir/C_/Users/shiva/MPLABProjects/_Micro_Oven/main.c.p1	3e44453b5b1d1510
+172	905	8178386631185416	C:/Users/shiva/MPLABProjects/_Micro_Oven/out/_Micro_Oven/production/default-production.elf	62611365845a2d89
+7	136	8178391929766034	CMakeFiles/A__Micro_Oven_default_default_XC8_compile.dir/C_/Users/shiva/MPLABProjects/_Micro_Oven/main.c.p1	3e44453b5b1d1510
+136	902	8178391931052212	C:/Users/shiva/MPLABProjects/_Micro_Oven/out/_Micro_Oven/production/default-production.elf	62611365845a2d89
+12	302	8178398095738422	CMakeFiles/A__Micro_Oven_default_default_XC8_compile.dir/C_/Users/shiva/MPLABProjects/_Micro_Oven/keypad.c.p1	8b10e4a67bed271c
