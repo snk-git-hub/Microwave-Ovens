@@ -1,15 +1,7 @@
 # ninja log v7
-49	200	8178360555229893	CMakeFiles/A__Micro_Oven_default_default_XC8_compile.dir/C_/Users/shiva/MPLABProjects/_Micro_Oven/timers.c.p1	6414cc2f789a3b89
-22	198	8178360554970667	CMakeFiles/A__Micro_Oven_default_default_XC8_compile.dir/C_/Users/shiva/MPLABProjects/_Micro_Oven/isr.c.p1	764a24d3750fbe52
-5	215	8178471875018840	CMakeFiles/A__Micro_Oven_default_default_XC8_compile.dir/C_/Users/shiva/MPLABProjects/_Micro_Oven/keypad.c.p1	ce403f84e0b67048
-5	169	8178473123784722	CMakeFiles/A__Micro_Oven_default_default_XC8_compile.dir/C_/Users/shiva/MPLABProjects/_Micro_Oven/main.c.p1	262158b92637ebe6
-9	255	8178360554844874	CMakeFiles/A__Micro_Oven_default_default_XC8_compile.dir/C_/Users/shiva/MPLABProjects/_Micro_Oven/clcd.c.p1	e66194297cb01b47
-170	1028	8178473125439361	C:/Users/shiva/MPLABProjects/_Micro_Oven/out/_Micro_Oven/default.elf	4098138f816a7b95
-22	321	8178478891446827	CMakeFiles/A__Micro_Oven_default_default_XC8_compile.dir/C_/Users/shiva/MPLABProjects/_Micro_Oven/isr.c.p1	764a24d3750fbe52
 51	322	8178478891752685	CMakeFiles/A__Micro_Oven_default_default_XC8_compile.dir/C_/Users/shiva/MPLABProjects/_Micro_Oven/timers.c.p1	6414cc2f789a3b89
+22	321	8178478891446827	CMakeFiles/A__Micro_Oven_default_default_XC8_compile.dir/C_/Users/shiva/MPLABProjects/_Micro_Oven/isr.c.p1	764a24d3750fbe52
 31	373	8178478891541147	CMakeFiles/A__Micro_Oven_default_default_XC8_compile.dir/C_/Users/shiva/MPLABProjects/_Micro_Oven/keypad.c.p1	ce403f84e0b67048
-14	374	8178478891374989	CMakeFiles/A__Micro_Oven_default_default_XC8_compile.dir/C_/Users/shiva/MPLABProjects/_Micro_Oven/clcd.c.p1	e66194297cb01b47
-38	378	8178478891617150	CMakeFiles/A__Micro_Oven_default_default_XC8_compile.dir/C_/Users/shiva/MPLABProjects/_Micro_Oven/main.c.p1	262158b92637ebe6
-378	1284	8178478895019712	C:/Users/shiva/MPLABProjects/_Micro_Oven/out/_Micro_Oven/default.elf	4098138f816a7b95
 4	153	8178479749532606	CMakeFiles/A__Micro_Oven_default_default_XC8_compile.dir/C_/Users/shiva/MPLABProjects/_Micro_Oven/main.c.p1	262158b92637ebe6
+14	374	8178478891374989	CMakeFiles/A__Micro_Oven_default_default_XC8_compile.dir/C_/Users/shiva/MPLABProjects/_Micro_Oven/clcd.c.p1	e66194297cb01b47
 154	966	8178479751033759	C:/Users/shiva/MPLABProjects/_Micro_Oven/out/_Micro_Oven/default.elf	4098138f816a7b95

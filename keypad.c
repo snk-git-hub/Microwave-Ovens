@@ -1,7 +1,6 @@
-
 #include <xc.h>
+#include "clcd.h"     _
 #include "keypad.h"
-
 static unsigned char keypad[4][3] =
 {
     {'1', '2', '3'},
@@ -9,20 +8,17 @@ static unsigned char keypad[4][3] =
     {'7', '8', '9'},
     {'*', '0', '#'}
 };
-
 void init_matrix(void)
 {
-    ROWS_DDR = 0x00;  
-    COL_DDR |= 0x07;  
-
+    ROWS_DDR &= 0xF0;          
+    COL_DDR  |= 0x07;          
+    OPTION_REGbits.nRBPU = 0;  
     PORTD |= 0x0F;
 }
 
-unsigned char read_key(unsigned char MODE)
+static unsigned char scan_key(void)
 {
-    unsigned char row, col;
-
-    for (row = 0; row < 4; row++)
+    for (unsigned char row = 0; row < 4; row++)
     {
         PORTD |= 0x0F;
 
@@ -33,15 +29,39 @@ unsigned char read_key(unsigned char MODE)
             case 2: RD1 = 0; break;
             case 3: RD0 = 0; break;
         }
+        __delay_us(10);
 
-        for (col = 0; col < 3; col++)
+        for (unsigned char col = 0; col < 3; col++)
         {
             if ((PORTB & (1 << col)) == 0)
-            {
                 return keypad[row][col];
+        }
+    }
+    return RELEASED;
+}
+
+unsigned char read_key(unsigned char mode)
+{
+    static unsigned char once = 1;
+    unsigned char k = scan_key();
+
+    if (mode == LEVEL)
+        return k;
+
+    if (k == RELEASED)
+    {
+        if(!once){
+            __delay_ms(20);
+            if(scan_key()==RELEASED){
+                once=1;
             }
         }
     }
-
+    else if (once) 
+    {
+        once = 0;
+        __delay_ms(20);        
+        return k;
+    }
     return RELEASED;
 }
