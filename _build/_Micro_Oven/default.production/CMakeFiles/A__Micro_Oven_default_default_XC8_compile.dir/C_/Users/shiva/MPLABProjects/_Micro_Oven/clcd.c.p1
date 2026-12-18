@@ -15,8 +15,6 @@ Version 4.0 HI-TECH Software Intermediate Code
 [v _TRISE2 `Vb ~T0 @X0 0 e@1098 ]
 "2998
 [v _TRISE1 `Vb ~T0 @X0 0 e@1097 ]
-"2213
-[v _ADCON1 `Vuc ~T0 @X0 0 e@159 ]
 "38 C:/Users/shiva/.mchp_packs/Microchip/PIC16Fxxx_DFP/1.9.176/xc8\pic\include\proc/pic16f877a.h
 [; <" INDF equ 00h ;# ">
 "45
@@ -179,80 +177,78 @@ Version 4.0 HI-TECH Software Intermediate Code
 [e = _TRISE2 -> -> 0 `i `b ]
 "21
 [e = _TRISE1 -> -> 0 `i `b ]
-"24
-[e = _ADCON1 -> -> 15 `i `uc ]
-"27
+"23
 [e = _RE1 -> -> 0 `i `b ]
-"28
+"24
 [e ( __delay (1 -> * -> -> 20 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
-"30
+"26
 [e ( _clcd_write (2 , -> -> 51 `i `uc -> -> 0 `i `uc ]
-"31
+"27
 [e ( __delay (1 -> * -> -> 5 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
-"32
+"28
 [e ( _clcd_write (2 , -> -> 51 `i `uc -> -> 0 `i `uc ]
-"33
+"29
 [e ( __delay (1 -> * -> -> 1 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
-"35
+"31
 [e ( _clcd_write (2 , -> -> 56 `i `uc -> -> 0 `i `uc ]
-"36
+"32
 [e ( _clcd_write (2 , -> -> 12 `i `uc -> -> 0 `i `uc ]
-"37
+"33
 [e ( _clcd_write (2 , -> -> 6 `i `uc -> -> 0 `i `uc ]
-"38
+"34
 [e ( _clcd_write (2 , -> -> 1 `i `uc -> -> 0 `i `uc ]
-"39
+"35
 [e :UE 101 ]
 }
-"41
+"37
 [v _clcd_putch `(v ~T0 @X0 1 ef2`Cuc`uc ]
-"42
+"38
 {
 [e :U _clcd_putch ]
-"41
+"37
 [v _data `Cuc ~T0 @X0 1 r1 ]
 [v _addr `uc ~T0 @X0 1 r2 ]
-"42
+"38
 [f ]
-"43
+"39
 [e ( _clcd_write (2 , _addr -> -> 0 `i `uc ]
-"44
+"40
 [e ( _clcd_write (2 , -> _data `uc -> -> 1 `i `uc ]
-"45
+"41
 [e :UE 102 ]
 }
-"47
+"43
 [v _clcd_print `(v ~T0 @X0 1 ef2`*Cuc`uc ]
-"48
+"44
 {
 [e :U _clcd_print ]
-"47
+"43
 [v _str `*Cuc ~T0 @X0 1 r1 ]
 [v _addr `uc ~T0 @X0 1 r2 ]
-"48
+"44
 [f ]
-"49
+"45
 [e ( _clcd_write (2 , _addr -> -> 0 `i `uc ]
-"50
+"46
 [e $U 104  ]
 [e :U 105 ]
-"51
+"47
 [e ( _clcd_write (2 , -> *U ++ _str * -> -> 1 `i `x -> -> # *U _str `i `x `uc -> -> 1 `i `uc ]
 [e :U 104 ]
-"50
+"46
 [e $ != -> *U _str `i -> 0 `i 105  ]
 [e :U 106 ]
-"52
+"48
 [e :UE 103 ]
 }
-"53
+"50
 [v _clcd_clear `(v ~T0 @X0 1 ef ]
-"54
+"51
 {
 [e :U _clcd_clear ]
 [f ]
-"55
+"52
 [e ( _clcd_write (2 , -> -> 1 `i `uc -> -> 0 `i `uc ]
-"56
+"53
 [e :UE 107 ]
 }

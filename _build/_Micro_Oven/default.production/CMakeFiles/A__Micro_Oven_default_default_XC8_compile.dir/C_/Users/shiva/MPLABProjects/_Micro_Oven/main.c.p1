@@ -5,35 +5,41 @@ Version 4.0 HI-TECH Software Intermediate Code
 [v _clcd_clear `(v ~T0 @X0 0 ef ]
 "35
 [v _clcd_print `(v ~T0 @X0 0 ef2`*Cuc`uc ]
-"26 C:\Users\shiva\MPLABProjects\_Micro_Oven/keypad.h
-[v _read_key `(uc ~T0 @X0 0 ef1`uc ]
-[p mainexit ]
-"2213 C:/Users/shiva/.mchp_packs/Microchip/PIC16Fxxx_DFP/1.9.176/xc8\pic\include\proc/pic16f877a.h
-[v _ADCON1 `Vuc ~T0 @X0 0 e@159 ]
-"1427
-[s S62 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
-[n S62 . TRISC0 TRISC1 TRISC2 TRISC3 TRISC4 TRISC5 TRISC6 TRISC7 ]
-"1426
-[u S61 `S62 1 ]
-[n S61 . . ]
-"1438
-[v _TRISCbits `VS61 ~T0 @X0 0 e@135 ]
-"268
-[s S14 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
-[n S14 . RC0 RC1 RC2 RC3 RC4 RC5 RC6 RC7 ]
-"267
-[u S13 `S14 1 ]
-[n S13 . . ]
-"279
-[v _PORTCbits `VS13 ~T0 @X0 0 e@7 ]
-"33 C:\Users\shiva\MPLABProjects\_Micro_Oven/clcd.h
-[v _init_clcd `(v ~T0 @X0 0 ef ]
-"25 C:\Users\shiva\MPLABProjects\_Micro_Oven/keypad.h
-[v _init_matrix `(v ~T0 @X0 0 ef ]
+"2698 C:/Users/shiva/.mchp_packs/Microchip/PIC16Fxxx_DFP/1.9.176/xc8\pic\include\proc/pic16f877a.h
+[v _RC2 `Vb ~T0 @X0 0 e@58 ]
+"2707
+[v _RC5 `Vb ~T0 @X0 0 e@61 ]
+"8 C:\Users\shiva\MPLABProjects\_Micro_Oven/timers.h
+[v _start_timer `(v ~T0 @X0 0 ef ]
+"10
+[v _stop_timer `(v ~T0 @X0 0 ef ]
+"2695 C:/Users/shiva/.mchp_packs/Microchip/PIC16Fxxx_DFP/1.9.176/xc8\pic\include\proc/pic16f877a.h
+[v _RC1 `Vb ~T0 @X0 0 e@57 ]
 [v F164 `(v ~T0 @X0 1 tf1`ul ]
 "20 c:\Program Files\Microchip\xc8\v4.00\pic\include/builtins.h
 [v __delay `JF164 ~T0 @X0 0 e ]
 [p i __delay ]
+"13 C:\Users\shiva\MPLABProjects\_Micro_Oven/keypad.h
+[v _read_key `(uc ~T0 @X0 0 ef1`uc ]
+"5 C:\Users\shiva\MPLABProjects\_Micro_Oven/timers.h
+[v _one_sec_flag `Vuc ~T0 @X0 0 e ]
+[p mainexit ]
+"2213 C:/Users/shiva/.mchp_packs/Microchip/PIC16Fxxx_DFP/1.9.176/xc8\pic\include\proc/pic16f877a.h
+[v _ADCON1 `Vuc ~T0 @X0 0 e@159 ]
+"2950
+[v _TRISC1 `Vb ~T0 @X0 0 e@1081 ]
+"2953
+[v _TRISC2 `Vb ~T0 @X0 0 e@1082 ]
+"2962
+[v _TRISC5 `Vb ~T0 @X0 0 e@1085 ]
+"33 C:\Users\shiva\MPLABProjects\_Micro_Oven/clcd.h
+[v _init_clcd `(v ~T0 @X0 0 ef ]
+"12 C:\Users\shiva\MPLABProjects\_Micro_Oven/keypad.h
+[v _init_matrix `(v ~T0 @X0 0 ef ]
+"7 C:\Users\shiva\MPLABProjects\_Micro_Oven/timers.h
+[v _init_timer2 `(v ~T0 @X0 0 ef ]
+"9
+[v _resume_timer `(v ~T0 @X0 0 ef ]
 "38 C:/Users/shiva/.mchp_packs/Microchip/PIC16Fxxx_DFP/1.9.176/xc8\pic\include\proc/pic16f877a.h
 [; <" INDF equ 00h ;# ">
 "45
@@ -154,312 +160,680 @@ Version 4.0 HI-TECH Software Intermediate Code
 [; <" EECON1 equ 018Ch ;# ">
 "2347
 [; <" EECON2 equ 018Dh ;# ">
-"5 C:\Users\shiva\MPLABProjects\_Micro_Oven\main.c
+"6 C:\Users\shiva\MPLABProjects\_Micro_Oven\main.c
 [p x FOSC  =  HS ]
-"6
-[p x WDTE  =  OFF ]
 "7
-[p x PWRTE  =  ON ]
+[p x WDTE  =  OFF ]
 "8
-[p x BOREN  =  ON ]
+[p x PWRTE  =  ON ]
 "9
-[p x LVP  =  OFF ]
+[p x BOREN  =  ON ]
 "10
-[p x CPD  =  OFF ]
+[p x LVP  =  OFF ]
 "11
-[p x WRT  =  OFF ]
+[p x CPD  =  OFF ]
 "12
+[p x WRT  =  OFF ]
+"13
 [p x CP  =  OFF ]
-"17
+"27
 [v _minutes `uc ~T0 @X0 1 e ]
 [i _minutes
 -> -> 0 `i `uc
 ]
-"18
+"28
 [v _seconds `uc ~T0 @X0 1 e ]
 [i _seconds
 -> -> 0 `i `uc
 ]
-"20
+"29
+[v _screen `uc ~T0 @X0 1 e ]
+[i _screen
+-> -> 0 `i `uc
+]
+"30
+[v _running `uc ~T0 @X0 1 e ]
+[i _running
+-> -> 0 `i `uc
+]
+"34
+[v _print_2digit `(v ~T0 @X0 1 sf2`uc`uc ]
+"35
+{
+[e :U _print_2digit ]
+"34
+[v _value `uc ~T0 @X0 1 r1 ]
+[v _addr `uc ~T0 @X0 1 r2 ]
+"35
+[f ]
+"36
+[e ( _clcd_putch (2 , -> + -> / -> _value `i -> 10 `i `ui -> 48 `ui `uc _addr ]
+"37
+[e ( _clcd_putch (2 , -> + -> % -> _value `i -> 10 `i `ui -> 48 `ui `uc -> + -> _addr `i -> 1 `i `uc ]
+"38
+[e :UE 99 ]
+}
+"40
+[v _print_3digit `(v ~T0 @X0 1 sf2`ui`uc ]
+"41
+{
+[e :U _print_3digit ]
+"40
+[v _value `ui ~T0 @X0 1 r1 ]
+[v _addr `uc ~T0 @X0 1 r2 ]
+"41
+[f ]
+"42
+[e ( _clcd_putch (2 , -> + / _value -> -> 100 `i `ui -> 48 `ui `uc _addr ]
+"43
+[e ( _clcd_putch (2 , -> + % / _value -> -> 10 `i `ui -> -> 10 `i `ui -> 48 `ui `uc -> + -> _addr `i -> 1 `i `uc ]
+"44
+[e ( _clcd_putch (2 , -> + % _value -> -> 10 `i `ui -> 48 `ui `uc -> + -> _addr `i -> 2 `i `uc ]
+"45
+[e :UE 100 ]
+}
+"47
 [v _draw_block_row `(v ~T0 @X0 1 sf1`uc ]
+"48
 {
 [e :U _draw_block_row ]
+"47
 [v _line `uc ~T0 @X0 1 r1 ]
+"48
 [f ]
-"21
+"49
 {
 [v _i `uc ~T0 @X0 1 a ]
 [e = _i -> -> 0 `i `uc ]
-[e $ < -> _i `i -> 16 `i 100  ]
-[e $U 101  ]
-[e :U 100 ]
-{
-"22
+[e $ < -> _i `i -> 16 `i 102  ]
+[e $U 103  ]
+[e :U 102 ]
+"50
 [e ( _clcd_putch (2 , -> -> 255 `i `uc -> + -> _line `i -> _i `i `uc ]
-"23
-}
-"21
+"49
 [e ++ _i -> -> 1 `i `uc ]
-[e $ < -> _i `i -> 16 `i 100  ]
-[e :U 101 ]
-"23
+[e $ < -> _i `i -> 16 `i 102  ]
+[e :U 103 ]
+"50
 }
-"24
-[e :UE 99 ]
+"51
+[e :UE 101 ]
 }
-"26
+"53
 [v _show_menu `(v ~T0 @X0 1 sf ]
+"54
 {
 [e :U _show_menu ]
 [f ]
-"27
+"55
+[e = _screen -> -> 0 `i `uc ]
+"56
 [e ( _clcd_clear ..  ]
-"28
+"57
 [e ( _clcd_print (2 , :s 1C -> + -> 128 `i -> 0 `i `uc ]
-"29
+"58
 [e ( _clcd_print (2 , :s 2C -> + -> 192 `i -> 0 `i `uc ]
-"30
+"59
 [e ( _clcd_print (2 , :s 3C -> + -> 144 `i -> 0 `i `uc ]
-"31
+"60
 [e ( _clcd_print (2 , :s 4C -> + -> 208 `i -> 0 `i `uc ]
-"32
-[e :UE 103 ]
-}
-"34
-[v _print_2digit `(v ~T0 @X0 1 sf2`uc`uc ]
-{
-[e :U _print_2digit ]
-[v _value `uc ~T0 @X0 1 r1 ]
-[v _addr `uc ~T0 @X0 1 r2 ]
-[f ]
-"35
-[e ( _clcd_putch (2 , -> + -> / -> _value `i -> 10 `i `ui -> 48 `ui `uc _addr ]
-"36
-[e ( _clcd_putch (2 , -> + -> % -> _value `i -> 10 `i `ui -> 48 `ui `uc -> + -> _addr `i -> 1 `i `uc ]
-"37
-[e :UE 104 ]
-}
-"39
-[v _show_run_screen `(v ~T0 @X0 1 sf ]
-{
-[e :U _show_run_screen ]
-[f ]
-"40
-[e ( _clcd_clear ..  ]
-"41
-[e ( _clcd_print (2 , :s 5C -> + -> 128 `i -> 0 `i `uc ]
-"42
-[e ( _print_2digit (2 , _minutes -> + -> 128 `i -> 7 `i `uc ]
-"43
-[e ( _print_2digit (2 , _seconds -> + -> 128 `i -> 10 `i `uc ]
-"45
-[e ( _clcd_print (2 , :s 6C -> + -> 192 `i -> 0 `i `uc ]
-"46
-[e ( _clcd_print (2 , :s 7C -> + -> 144 `i -> 0 `i `uc ]
-"47
-[e ( _clcd_print (2 , :s 8C -> + -> 208 `i -> 0 `i `uc ]
-"48
+"61
 [e :UE 105 ]
 }
-"50
+"63
+[v _show_time `(v ~T0 @X0 1 sf ]
+"64
+{
+[e :U _show_time ]
+[f ]
+"65
+[e ( _print_2digit (2 , _minutes -> + -> 128 `i -> 7 `i `uc ]
+"66
+[e ( _print_2digit (2 , _seconds -> + -> 128 `i -> 10 `i `uc ]
+"67
+[e :UE 106 ]
+}
+"71
+[v _start_cooking `(v ~T0 @X0 1 sf1`uc ]
+"72
+{
+[e :U _start_cooking ]
+"71
+[v _use_heater `uc ~T0 @X0 1 r1 ]
+"72
+[f ]
+"73
+[e = _screen -> -> 1 `i `uc ]
+"74
+[e ( _clcd_clear ..  ]
+"75
+[e ( _clcd_print (2 , :s 5C -> + -> 128 `i -> 0 `i `uc ]
+"76
+[e ( _clcd_print (2 , :s 6C -> + -> 192 `i -> 0 `i `uc ]
+"77
+[e ( _clcd_print (2 , :s 7C -> + -> 144 `i -> 0 `i `uc ]
+"78
+[e ( _clcd_print (2 , :s 8C -> + -> 208 `i -> 0 `i `uc ]
+"79
+[e ( _show_time ..  ]
+"81
+[e = _running -> -> 1 `i `uc ]
+"82
+[e = _RC2 -> -> 1 `i `b ]
+"83
+[e = _RC5 -> _use_heater `b ]
+"84
+[e ( _start_timer ..  ]
+"85
+[e :UE 107 ]
+}
+"87
+[v _stop_cooking `(v ~T0 @X0 1 sf ]
+"88
+{
+[e :U _stop_cooking ]
+[f ]
+"89
+[e ( _stop_timer ..  ]
+"90
+[e = _running -> -> 0 `i `uc ]
+"91
+[e = _RC2 -> -> 0 `i `b ]
+"92
+[e = _RC5 -> -> 0 `i `b ]
+"93
+[e :UE 108 ]
+}
+"95
+[v _count_down `(v ~T0 @X0 1 sf ]
+"96
+{
+[e :U _count_down ]
+[f ]
+"97
+[e $ ! > -> _seconds `i -> 0 `i 110  ]
+"98
+{
+"99
+[e -- _seconds -> -> 1 `i `uc ]
+"100
+}
+[e $U 111  ]
+"101
+[e :U 110 ]
+[e $ ! > -> _minutes `i -> 0 `i 112  ]
+"102
+{
+"103
+[e -- _minutes -> -> 1 `i `uc ]
+"104
+[e = _seconds -> -> 59 `i `uc ]
+"105
+}
+[e :U 112 ]
+[e :U 111 ]
+"106
+[e ( _show_time ..  ]
+"108
+[e $ ! && == -> _minutes `i -> 0 `i == -> _seconds `i -> 0 `i 113  ]
+"109
+{
+"110
+[e ( _stop_cooking ..  ]
+"111
+[e ( _clcd_clear ..  ]
+"112
+[e ( _clcd_print (2 , :s 9C -> + -> 192 `i -> 0 `i `uc ]
+"113
+[e = _RC1 -> -> 1 `i `b ]
+"114
+[e ( __delay (1 -> * -> -> 2000 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
+"115
+[e = _RC1 -> -> 0 `i `b ]
+"116
+[e ( _show_menu ..  ]
+"117
+}
+[e :U 113 ]
+"118
+[e :UE 109 ]
+}
+"120
+[v _add_30_sec `(v ~T0 @X0 1 sf ]
+"121
+{
+[e :U _add_30_sec ]
+[f ]
+"122
+[v _total `ui ~T0 @X0 1 a ]
+[e = _total + + * -> _minutes `ui -> 60 `ui -> _seconds `ui -> -> 30 `i `ui ]
+"124
+[e $ ! > _total -> -> 5999 `i `ui 115  ]
+"125
+[e = _total -> -> 5999 `i `ui ]
+[e :U 115 ]
+"127
+[e = _minutes -> / _total -> -> 60 `i `ui `uc ]
+"128
+[e = _seconds -> % _total -> -> 60 `i `ui `uc ]
+"129
+[e ( _show_time ..  ]
+"130
+[e :UE 114 ]
+}
+"134
 [v _SET_TIME `(v ~T0 @X0 1 sf ]
+"135
 {
 [e :U _SET_TIME ]
 [f ]
-"51
+"136
 [v _value `ui ~T0 @X0 1 a ]
 [e = _value -> -> 0 `i `ui ]
-"53
+"138
 [e ( _clcd_clear ..  ]
-"54
-[e ( _clcd_print (2 , :s 9C -> + -> 128 `i -> 0 `i `uc ]
-"55
-[e ( _clcd_print (2 , :s 10C -> + -> 192 `i -> 0 `i `uc ]
-"56
-[e ( _clcd_print (2 , :s 11C -> + -> 208 `i -> 0 `i `uc ]
-"58
-[e :U 108 ]
+"139
+[e ( _clcd_print (2 , :s 10C -> + -> 128 `i -> 0 `i `uc ]
+"140
+[e ( _clcd_print (2 , :s 11C -> + -> 192 `i -> 0 `i `uc ]
+"141
+[e ( _clcd_print (2 , :s 12C -> + -> 208 `i -> 0 `i `uc ]
+"143
+[e :U 118 ]
+"144
 {
-"59
+"145
 [v _k `uc ~T0 @X0 1 a ]
 [e = _k ( _read_key (1 -> -> 1 `i `uc ]
-"61
-[e $ ! && >= -> _k `ui -> 48 `ui <= -> _k `ui -> 57 `ui 110  ]
-{
-"62
+"147
+[e $ ! && >= -> _k `ui -> 48 `ui <= -> _k `ui -> 57 `ui 120  ]
+"148
 [e = _value + * % _value -> -> 1000 `i `ui -> -> 10 `i `ui - -> _k `ui -> 48 `ui ]
-"63
-}
-[e $U 111  ]
-[e :U 110 ]
-[e $ ! == -> _k `ui -> 42 `ui 112  ]
-{
-"64
+[e $U 121  ]
+"149
+[e :U 120 ]
+[e $ ! == -> _k `ui -> 42 `ui 122  ]
+"150
 [e = _value -> -> 0 `i `ui ]
-"65
-}
-[e $U 113  ]
-[e :U 112 ]
-[e $ ! && == -> _k `ui -> 35 `ui != _value -> -> 0 `i `ui 114  ]
-"66
-[e $U 109  ]
-[e $U 115  ]
-"67
-[e :U 114 ]
-{
-"68
-[e $U 107  ]
-"69
-}
-[e :U 115 ]
-[e :U 113 ]
-[e :U 111 ]
-"70
+[e $U 123  ]
+"151
+[e :U 122 ]
+[e $ ! && == -> _k `ui -> 35 `ui != _value -> -> 0 `i `ui 124  ]
+"152
+[e $U 119  ]
+[e $U 125  ]
+"153
+[e :U 124 ]
+"154
+[e $U 117  ]
+[e :U 125 ]
+[e :U 123 ]
+[e :U 121 ]
+"156
 [e ( _print_2digit (2 , -> / _value -> -> 100 `i `ui `uc -> + -> 192 `i -> 6 `i `uc ]
-"71
+"157
 [e ( _print_2digit (2 , -> % _value -> -> 100 `i `ui `uc -> + -> 192 `i -> 9 `i `uc ]
-"72
+"158
 }
-[e :U 107 ]
-"58
-[e $U 108  ]
-[e :U 109 ]
-"73
+[e :U 117 ]
+"143
+[e $U 118  ]
+[e :U 119 ]
+"160
 [e = _minutes -> / _value -> -> 100 `i `ui `uc ]
-"74
+"161
 [e = _seconds -> % _value -> -> 100 `i `ui `uc ]
-"75
-[e $ ! > -> _seconds `i -> 59 `i 116  ]
-{
-"76
+"162
+[e $ ! > -> _seconds `i -> 59 `i 126  ]
+"163
 [e = _seconds -> -> 59 `i `uc ]
-"77
+[e :U 126 ]
+"164
+[e :UE 116 ]
 }
-[e :U 116 ]
-"78
-[e :UE 106 ]
+"166
+[v _SET_TEMP `(ui ~T0 @X0 1 sf ]
+"167
+{
+[e :U _SET_TEMP ]
+[f ]
+"168
+[v _value `ui ~T0 @X0 1 a ]
+[e = _value -> -> 0 `i `ui ]
+"170
+[e ( _clcd_clear ..  ]
+"171
+[e ( _clcd_print (2 , :s 13C -> + -> 128 `i -> 0 `i `uc ]
+"172
+[e ( _clcd_print (2 , :s 14C -> + -> 192 `i -> 0 `i `uc ]
+"173
+[e ( _clcd_print (2 , :s 15C -> + -> 208 `i -> 0 `i `uc ]
+"175
+[e :U 129 ]
+"176
+{
+"177
+[v _k `uc ~T0 @X0 1 a ]
+[e = _k ( _read_key (1 -> -> 1 `i `uc ]
+"179
+[e $ ! && >= -> _k `ui -> 48 `ui <= -> _k `ui -> 57 `ui 131  ]
+"180
+[e = _value + * % _value -> -> 100 `i `ui -> -> 10 `i `ui - -> _k `ui -> 48 `ui ]
+[e $U 132  ]
+"181
+[e :U 131 ]
+[e $ ! == -> _k `ui -> 42 `ui 133  ]
+"182
+[e = _value -> -> 0 `i `ui ]
+[e $U 134  ]
+"183
+[e :U 133 ]
+[e $ ! && == -> _k `ui -> 35 `ui != _value -> -> 0 `i `ui 135  ]
+"184
+[e $U 130  ]
+[e $U 136  ]
+"185
+[e :U 135 ]
+"186
+[e $U 128  ]
+[e :U 136 ]
+[e :U 134 ]
+[e :U 132 ]
+"188
+[e ( _print_3digit (2 , _value -> + -> 192 `i -> 7 `i `uc ]
+"189
+}
+[e :U 128 ]
+"175
+[e $U 129  ]
+[e :U 130 ]
+"191
+[e $ ! > _value -> -> 250 `i `ui 137  ]
+"192
+[e = _value -> -> 250 `i `ui ]
+[e :U 137 ]
+"193
+[e ) _value ]
+[e $UE 127  ]
+"194
+[e :UE 127 ]
+}
+"196
+[v _pre_heat `(v ~T0 @X0 1 sf ]
+"197
+{
+[e :U _pre_heat ]
+[f ]
+"198
+[v _remaining `ui ~T0 @X0 1 a ]
+[e = _remaining -> -> 180 `i `ui ]
+"200
+[e ( _clcd_clear ..  ]
+"201
+[e ( _clcd_print (2 , :s 16C -> + -> 128 `i -> 2 `i `uc ]
+"202
+[e ( _clcd_print (2 , :s 17C -> + -> 192 `i -> 0 `i `uc ]
+"203
+[e ( _print_3digit (2 , _remaining -> + -> 192 `i -> 10 `i `uc ]
+"205
+[e = _RC2 -> -> 1 `i `b ]
+"206
+[e = _RC5 -> -> 1 `i `b ]
+"207
+[e ( _start_timer ..  ]
+"209
+[e $U 139  ]
+[e :U 140 ]
+"210
+{
+"211
+[e $ ! != -> _one_sec_flag `i -> 0 `i 142  ]
+"212
+{
+"213
+[e = _one_sec_flag -> -> 0 `i `uc ]
+"214
+[e -- _remaining -> -> 1 `i `ui ]
+"215
+[e ( _print_3digit (2 , _remaining -> + -> 192 `i -> 10 `i `uc ]
+"216
+}
+[e :U 142 ]
+"217
+}
+[e :U 139 ]
+"209
+[e $ > _remaining -> -> 0 `i `ui 140  ]
+[e :U 141 ]
+"219
+[e ( _stop_timer ..  ]
+"220
+[e = _RC5 -> -> 0 `i `b ]
+"221
+[e = _RC2 -> -> 0 `i `b ]
+"223
+[e = _RC1 -> -> 1 `i `b ]
+"224
+[e ( __delay (1 -> * -> -> 500 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
+"225
+[e = _RC1 -> -> 0 `i `b ]
+"226
+[e :UE 138 ]
 }
 [v $root$_main `(v ~T0 @X0 0 e ]
-"81
+"230
 [v _main `(v ~T0 @X0 1 ef ]
+"231
 {
 [e :U _main ]
 [f ]
-"82
+"232
 [e = _ADCON1 -> -> 6 `i `uc ]
-"83
-[e = . . _TRISCbits 0 0 -> -> 0 `i `uc ]
-"84
-[e = . . _PORTCbits 0 0 -> -> 0 `i `uc ]
-"86
+"233
+[e = _TRISC1 -> -> 0 `i `b ]
+"234
+[e = _TRISC2 -> -> 0 `i `b ]
+"235
+[e = _TRISC5 -> -> 0 `i `b ]
+"236
+[e = _RC1 -> -> 0 `i `b ]
+"237
+[e = _RC2 -> -> 0 `i `b ]
+"238
+[e = _RC5 -> -> 0 `i `b ]
+"240
 [e ( _init_clcd ..  ]
-"87
+"241
 [e ( _init_matrix ..  ]
-"89
+"242
+[e ( _init_timer2 ..  ]
+"244
 [e ( _draw_block_row (1 -> + -> 128 `i -> 0 `i `uc ]
-"90
-[e ( _clcd_print (2 , :s 12C -> + -> 192 `i -> 0 `i `uc ]
-"91
-[e ( _clcd_print (2 , :s 13C -> + -> 144 `i -> 0 `i `uc ]
-"92
+"245
+[e ( _clcd_print (2 , :s 18C -> + -> 192 `i -> 0 `i `uc ]
+"246
+[e ( _clcd_print (2 , :s 19C -> + -> 144 `i -> 0 `i `uc ]
+"247
 [e ( _draw_block_row (1 -> + -> 208 `i -> 0 `i `uc ]
-"93
+"248
 [e ( __delay (1 -> * -> -> 2000 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
-"95
+"250
 [e ( _show_menu ..  ]
-"97
-[e :U 119 ]
+"252
+[e :U 145 ]
+"253
 {
-"98
+"254
 [v _key `uc ~T0 @X0 1 a ]
 [e = _key ( _read_key (1 -> -> 1 `i `uc ]
-"100
-[e $ ! == -> _key `ui -> 49 `ui 121  ]
+"256
+[e $ ! == -> _screen `i -> 0 `i 147  ]
+"257
 {
-"101
+"258
+[e $ ! == -> _key `ui -> 49 `ui 148  ]
+"259
+{
+"260
 [e ( _clcd_clear ..  ]
-"102
-[e ( _clcd_print (2 , :s 14C -> + -> 192 `i -> 0 `i `uc ]
-"103
+"261
+[e ( _clcd_print (2 , :s 20C -> + -> 192 `i -> 0 `i `uc ]
+"262
 [e ( __delay (1 -> * -> -> 3000 `i `d / -> -> 20000000 `l `d .4000.0 `ul ]
-"104
+"263
 [e ( _SET_TIME ..  ]
-"105
-[e ( _show_run_screen ..  ]
-"106
+"264
+[e ( _start_cooking (1 -> -> 0 `i `uc ]
+"265
 }
-[e $U 122  ]
-[e :U 121 ]
-[e $ ! == -> _key `ui -> 50 `ui 123  ]
+[e $U 149  ]
+"266
+[e :U 148 ]
+[e $ ! == -> _key `ui -> 50 `ui 150  ]
+"267
 {
-"107
+"268
 [e ( _SET_TIME ..  ]
-"108
-[e ( _show_run_screen ..  ]
-"109
+"269
+[e ( _start_cooking (1 -> -> 1 `i `uc ]
+"270
 }
-[e $U 124  ]
-[e :U 123 ]
-[e $ ! == -> _key `ui -> 51 `ui 125  ]
+[e $U 151  ]
+"271
+[e :U 150 ]
+[e $ ! == -> _key `ui -> 51 `ui 152  ]
+"272
 {
-"110
-[e ( _clcd_clear ..  ]
-"111
-[e ( _clcd_print (2 , :s 15C -> + -> 128 `i -> 0 `i `uc ]
-"112
-[e ( _clcd_print (2 , :s 16C -> + -> 192 `i -> 0 `i `uc ]
-"113
-[e ( _clcd_print (2 , :s 17C -> + -> 208 `i -> 0 `i `uc ]
-"114
+"273
+[e ( _SET_TEMP ..  ]
+"274
+[e ( _pre_heat ..  ]
+"275
+[e ( _SET_TIME ..  ]
+"276
+[e ( _start_cooking (1 -> -> 1 `i `uc ]
+"277
 }
-[e $U 126  ]
-[e :U 125 ]
-[e $ ! == -> _key `ui -> 52 `ui 127  ]
+[e $U 153  ]
+"278
+[e :U 152 ]
+[e $ ! == -> _key `ui -> 52 `ui 154  ]
+"279
 {
-"115
+"280
 [e = _minutes -> -> 0 `i `uc ]
-"116
+"281
 [e = _seconds -> -> 30 `i `uc ]
-"117
-[e ( _show_run_screen ..  ]
-"118
+"282
+[e ( _start_cooking (1 -> -> 0 `i `uc ]
+"283
 }
-[e $U 128  ]
-[e :U 127 ]
-[e $ ! == -> _key `ui -> 54 `ui 129  ]
+[e :U 154 ]
+[e :U 153 ]
+[e :U 151 ]
+[e :U 149 ]
+"284
+}
+[e $U 155  ]
+"285
+[e :U 147 ]
+[e $ ! == -> _screen `i -> 1 `i 156  ]
+"286
 {
-"119
+"287
+[e $ ! == -> _key `ui -> 52 `ui 157  ]
+"288
+{
+"289
+[e $ ! != -> _running `i -> 0 `i 158  ]
+"290
+{
+"291
+[e ( _add_30_sec ..  ]
+"292
+}
+[e $U 159  ]
+"293
+[e :U 158 ]
+"294
+{
+"295
+[e = _running -> -> 1 `i `uc ]
+"296
+[e = _RC2 -> -> 1 `i `b ]
+"297
+[e ( _resume_timer ..  ]
+"298
+}
+[e :U 159 ]
+"299
+}
+[e $U 160  ]
+"300
+[e :U 157 ]
+[e $ ! == -> _key `ui -> 53 `ui 161  ]
+"301
+{
+"302
+[e ( _stop_cooking ..  ]
+"303
+}
+[e $U 162  ]
+"304
+[e :U 161 ]
+[e $ ! == -> _key `ui -> 54 `ui 163  ]
+"305
+{
+"306
+[e ( _stop_cooking ..  ]
+"307
 [e ( _show_menu ..  ]
-"120
+"308
 }
-[e :U 129 ]
-[e :U 128 ]
-[e :U 126 ]
-[e :U 124 ]
-[e :U 122 ]
-"121
+[e :U 163 ]
+[e :U 162 ]
+[e :U 160 ]
+"310
+[e $ ! && != -> _running `i -> 0 `i != -> _one_sec_flag `i -> 0 `i 164  ]
+"311
+{
+"312
+[e = _one_sec_flag -> -> 0 `i `uc ]
+"313
+[e ( _count_down ..  ]
+"314
 }
-[e :U 118 ]
-"97
-[e $U 119  ]
-[e :U 120 ]
-"122
-[e :UE 117 ]
+[e :U 164 ]
+"315
+}
+[e :U 156 ]
+[e :U 155 ]
+"316
+}
+[e :U 144 ]
+"252
+[e $U 145  ]
+[e :U 146 ]
+"317
+[e :UE 143 ]
 }
 [a 4C 52 46 83 116 97 114 116 0 ]
 [a 8C 54 46 83 116 111 112 0 ]
 [a 1C 49 46 77 105 99 114 111 0 ]
 [a 3C 51 46 67 111 110 118 101 99 116 105 111 110 0 ]
-[a 13C 77 105 99 114 111 119 97 118 101 32 79 118 101 110 0 ]
+[a 19C 32 77 105 99 114 111 119 97 118 101 32 79 118 101 110 0 ]
 [a 2C 50 46 71 114 105 108 108 0 ]
+[a 16C 80 114 101 45 72 101 97 116 105 110 103 0 ]
 [a 7C 53 46 80 97 117 115 101 0 ]
 [a 6C 52 46 83 116 97 114 116 47 82 101 115 117 109 101 0 ]
-[a 14C 80 79 87 69 82 32 61 32 57 48 48 87 0 ]
-[a 17C 42 67 76 69 65 82 32 32 35 58 69 78 84 69 82 0 ]
-[a 11C 42 58 67 76 69 65 82 32 32 32 32 35 58 69 78 84 69 82 0 ]
-[a 12C 32 80 111 119 101 114 105 110 103 32 79 78 0 ]
+[a 17C 84 105 109 101 32 82 101 109 46 61 48 48 48 115 101 99 0 ]
+[a 20C 80 79 87 69 82 32 61 32 57 48 48 87 0 ]
+[a 12C 42 58 67 76 69 65 82 32 32 35 58 69 78 84 69 82 0 ]
+[a 15C 42 58 67 76 69 65 82 32 32 35 58 69 78 84 69 82 0 ]
+[a 18C 32 32 80 111 119 101 114 105 110 103 32 79 78 0 ]
 [a 5C 84 73 77 69 32 61 32 48 48 58 48 48 0 ]
-[a 10C 84 73 77 69 45 32 48 48 58 48 48 0 ]
-[a 16C 84 69 77 80 32 58 48 48 48 0 ]
-[a 9C 83 69 84 32 84 73 77 69 32 40 77 77 58 83 83 41 0 ]
-[a 15C 83 69 84 32 84 69 77 80 46 40 67 41 0 ]
+[a 11C 84 73 77 69 45 32 48 48 58 48 48 0 ]
+[a 14C 84 69 77 80 32 58 32 48 48 48 0 ]
+[a 10C 83 69 84 32 84 73 77 69 32 40 77 77 58 83 83 41 0 ]
+[a 13C 83 69 84 32 84 69 77 80 46 32 40 18446744073709551583 67 41 0 ]
+[a 9C 32 32 32 32 84 73 77 69 32 85 80 33 0 ]

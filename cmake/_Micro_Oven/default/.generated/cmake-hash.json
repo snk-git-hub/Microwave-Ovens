@@ -1,7 +1,9 @@
 {
     "hashFileVersion": "1.1.0",
-    "projectFileHash": "e7476fef3ef02112dbb5b17cfad0eebfeb5ef5e652c82dd3dd059ed509a07f8d",
-    "cmakeFilesHash": "17459dfc4c053916c0e4771f806aee7b3d37aae48a4a26430ed0574e5aa32fe0",
-    "cmakerVersion": "6.0.1",
-    "workspacePath": "c:/users/shiva/mplabprojects/_micro_oven"
+    "projectFileHash": "819e74358616911f24381c4b677d68e7ef086d44d2d3ac61601856e324eb5dbd",
+    "cmakeFilesHash": "937b6deca0bf7a974d0e9714046eb49b4145afe737452c2c6ef5a419c5d0aeb7",
+    "cmakerVersion": "7.1.0",
+    "workspacePath": "c:/users/shiva/mplabprojects/_micro_oven",
+    "toolchainPath": "c:/program files/microchip/xc8/v4.00",
+    "compilerPath": "c:/program files/microchip/xc8/v4.00/bin/xc8-cc"
 }
