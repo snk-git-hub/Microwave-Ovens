@@ -119,7 +119,7 @@ Microwave processing technology requires learning and understanding. Microwave o
 
 ---
 
-## 👤 Author
+##  Author
 
 **Saad Zaheer Ansari**
 Embedded Systems Intern, Emertxe Information Technology
